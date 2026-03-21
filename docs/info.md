@@ -46,15 +46,10 @@ Since the memory is volatile, you need to write your program into the RAM before
 
 *Note: Each instruction takes between 3 to 6 clock cycles to complete depending on its complexity (Fetch-Decode-Execute cycle).*
 
-### Example Program
-The follwing programm calculates the Fibonnaci Sequence.
-
-
-
 ## External hardware
 
 To fully interact with the CPU, the following external hardware is recommended:
 * **DIP Switches (12x):** 8 switches connected to `ui[7:0]` for data input, and 4 switches connected to `uio[3:0]` for memory address selection during programming.
 * **Toggle Switch (1x):** Connected to `uio[7]` to easily toggle between Programming and Execution mode.
 * **LEDs (8x):** Connected to the output pins `uo[7:0]` to read the visual output of the `OUT` instruction.
-* **USB-to-Serial Adapter (FTDI/CH340):** Connect the RX pin of the adapter to `uio[6]` (UART TX) to read the serial output of the CPU on your computer. Make sure to match the baud rate to your input clock frequency (e.g., 9600 baud).
+* **USB-to-Serial Adapter (FTDI/CH340):** Connect the RX pin of the adapter to `uio[6]` (UART TX) to read the serial output of the CPU on your computer. Make sure to match the baud rate to your input clock frequency (e.g., 9600 baud). You'll need to convert the received ASCII Characters to Decimal Values.
