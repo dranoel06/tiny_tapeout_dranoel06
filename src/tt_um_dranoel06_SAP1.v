@@ -12,7 +12,7 @@ module tt_um_dranoel06_SAP1 (
 
 
 assign uio_oe = 8'b01000000; 
-assign uio_out[7:7] = 1'b0;     
+assign uio_out[7] = 1'b0;     
 assign uio_out[5:0] = 6'b0;
 
 wire _ena_unused = ena;
